@@ -14,7 +14,6 @@ export const aboutBackground = [
 export const aboutLinks = [
   { label: 'github.com/timothylok', href: 'https://github.com/timothylok' },
   { label: 'linkedin.com/in/timlok', href: 'https://www.linkedin.com/in/timlok' },
-  { label: 'timlok@gmail.com', href: 'mailto:timlok@gmail.com' },
 ]
 
 export const aboutLocation = 'Auckland, New Zealand'

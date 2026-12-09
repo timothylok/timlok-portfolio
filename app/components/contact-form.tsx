@@ -128,7 +128,8 @@ export default function ContactForm() {
 
       {status === 'error' && (
         <p role="alert" className="text-sm text-red-400">
-          Something went wrong. Try emailing me directly.
+          Something went wrong. Try messaging me on{' '}
+          <a href="https://www.linkedin.com/in/timlok" target="_blank" rel="noopener noreferrer" className="underline">LinkedIn</a>.
         </p>
       )}
 

@@ -10,6 +10,7 @@ export type Project = {
   caseStudySlug?: string
   image?: string
   role?: string
+  client?: string
 }
 
 export const projects: Project[] = [
@@ -17,6 +18,7 @@ export const projects: Project[] = [
     id: 20,
     title: 'Azure cloud migration programme',
     role: 'Project Manager',
+    client: 'Aon',
     description: "Helped move the organisation's business applications from on-premises data centres to Microsoft Azure. Planned the migration in waves with rolling cutovers, managed the vendor doing the technical moves, and finished the programme with a clean data centre exit.",
     tags: ['Azure', 'Cloud migration', 'Programme management', 'Vendor management', 'Data centre exit'],
     category: 'Cloud & Infrastructure',

@@ -43,7 +43,7 @@ export default function ProjectCard({ project }: { project: Project }) {
       <div className="flex items-start justify-between gap-3">
         <div className="flex flex-col gap-1.5 min-w-0">
           <span className="text-xs font-mono uppercase tracking-wide text-muted-foreground">
-            {TYPE_LABEL[project.type]}{project.role && ` · ${project.role}`}
+            {TYPE_LABEL[project.type]}{project.role && ` · ${project.role}`}{project.client && ` · ${project.client}`}
           </span>
           <h3 className={cn(
             'font-display font-medium text-foreground leading-snug',

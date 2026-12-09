@@ -39,7 +39,10 @@ export default function ContactPage() {
           AI apps, dashboards, automations, and internal tools.
         </p>
         <p className="text-xs font-mono text-muted-foreground/70">
-          Prefer email? timlok [at] gmail [dot] com
+          Prefer LinkedIn?{' '}
+          <a href="https://www.linkedin.com/in/timlok" target="_blank" rel="noopener noreferrer" data-umami-event="Contact: LinkedIn" className="hover:text-foreground/80 transition-colors">
+            linkedin.com/in/timlok ↗
+          </a>
         </p>
       </section>
       <Footer />

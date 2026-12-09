@@ -2,19 +2,6 @@
 
 import { motion } from 'framer-motion'
 import { Button } from '@/components/ui/button'
-import { projects } from '@/app/data/projects'
-
-const CAREER_START_DATE = new Date(1998, 0, 1)
-const yearsExperience = Math.floor((Date.now() - CAREER_START_DATE.getTime()) / (1000 * 60 * 60 * 24 * 365.25))
-
-const AI_BUILDING_START_DATE = new Date(2024, 5, 1)
-const monthsAI = Math.floor((Date.now() - AI_BUILDING_START_DATE.getTime()) / (1000 * 60 * 60 * 24 * 30.44))
-
-const stats = [
-  { value: String(projects.length), label: 'projects shipped' },
-  { value: `${monthsAI} mo`, label: 'building with AI' },
-  { value: `${yearsExperience} yr`, label: 'software & PM' },
-]
 
 const fadeUp = (delay = 0) => ({
   initial: { opacity: 0, y: 20 },
@@ -40,7 +27,7 @@ export default function Hero() {
         <div className="mt-3 mb-7 h-px w-36 bg-gradient-to-r from-clay-500/70 to-transparent" />
 
         <motion.p {...fadeUp(0.2)} className="text-lg text-foreground/65 leading-relaxed mb-3">
-          Ex-Java developer turned Technical Project Manager — now building again, faster than before, with AI as my force multiplier.
+          Wrote the code. Ran the programmes. Now I direct the world's best AI agents, held to enterprise delivery standards.
         </motion.p>
 
         <motion.p {...fadeUp(0.25)} className="text-base text-foreground/65 leading-relaxed mb-8">
@@ -54,6 +41,14 @@ export default function Hero() {
             className="rounded-full px-5 py-2.5 h-auto bg-clay-500 hover:bg-clay-600 text-white border-0 transition duration-200 shadow-[0_1px_8px_rgba(160,82,45,0.30)] hover:shadow-[0_2px_14px_rgba(160,82,45,0.45)]"
           >
             Work with me →
+          </Button>
+          <Button
+            nativeButton={false}
+            variant="outline"
+            render={<a href="/about" data-umami-event="Hero: About" />}
+            className="rounded-full px-5 py-2.5 h-auto border-clay-500/25 text-foreground/65 transition-all duration-200 hover:bg-clay-50 hover:text-foreground hover:border-clay-500/45"
+          >
+            About →
           </Button>
           <Button
             nativeButton={false}
@@ -81,23 +76,6 @@ export default function Hero() {
           </Button>
         </motion.div>
       </div>
-
-      <motion.div
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ duration: 0.6, delay: 0.45 }}
-        className="mt-16 border-t border-border pt-12"
-      >
-        <div className="grid grid-cols-2 sm:grid-cols-3 gap-x-10 gap-y-6 max-w-lg">
-          {stats.map((stat) => (
-            <div key={stat.label}>
-              <p className="text-2xl font-display font-medium text-clay-600 mb-1">{stat.value}</p>
-              <p className="text-xs font-mono uppercase tracking-widest text-muted-foreground">{stat.label}</p>
-            </div>
-          ))}
-        </div>
-        <p className="mt-4 text-xs font-mono text-muted-foreground/60 tracking-wide">Next.js · Claude Code · Python · TypeScript</p>
-      </motion.div>
     </section>
   )
 }

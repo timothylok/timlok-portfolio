@@ -31,11 +31,13 @@ export default function CTA() {
             Work with me →
           </Button>
           <a
-            href="mailto:timlok@gmail.com"
-            data-umami-event="CTA Section: Email"
+            href="https://www.linkedin.com/in/timlok"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-umami-event="CTA Section: LinkedIn"
             className="text-sm font-mono text-muted-foreground hover:text-foreground/80 transition-colors"
           >
-            timlok@gmail.com
+            LinkedIn ↗
           </a>
         </div>
       </div>

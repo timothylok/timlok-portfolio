@@ -36,7 +36,7 @@ function FilterChip({ label, active, onClick, tag }: { label: string; active: bo
 
 export default function Projects() {
   const [activeCategory, setActiveCategory] = useState<Category>('All')
-  const [activeType, setActiveType] = useState<TypeFilter>('All')
+  const [activeType, setActiveType] = useState<TypeFilter>('commercial')
 
   const filtered = useMemo(() => {
     const base = projects.filter((p) =>

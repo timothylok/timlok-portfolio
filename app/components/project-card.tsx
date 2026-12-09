@@ -19,7 +19,7 @@ export default function ProjectCard({ project }: { project: Project }) {
       <div
         className={cn(
           'w-full overflow-hidden rounded-lg border border-clay-100 bg-clay-50',
-          project.highlight ? 'aspect-[21/9]' : 'aspect-video'
+          project.highlight ? 'aspect-[21/9]' : 'aspect-[3/2]'
         )}
       >
         {project.image ? (

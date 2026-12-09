@@ -1,5 +1,6 @@
 import Nav from './components/nav'
 import Hero from './components/hero'
+import Clients from './components/clients'
 import Projects from './components/projects'
 import About from './components/about'
 import CTA from './components/cta'
@@ -15,6 +16,7 @@ export default function Home() {
       />
       <Nav />
       <Hero />
+      <Clients />
       <Projects />
       <About />
       <CTA />

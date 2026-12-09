@@ -21,7 +21,7 @@ export const projects: Project[] = [
     tags: ['Azure', 'Cloud migration', 'Programme management', 'Vendor management', 'Data centre exit'],
     category: 'Cloud & Infrastructure',
     type: 'commercial',
-    image: '/projects/azure-cloud-migration.png',
+    image: '/projects/azure-cloud-migration.webp',
   },
   {
     id: 19,

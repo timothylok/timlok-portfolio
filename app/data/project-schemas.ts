@@ -405,7 +405,7 @@ export const projectSchemas = [
     alternateName: 'azure-cloud-migration',
     description: "Commercial programme moving an organisation's business applications from on-premises data centres to Microsoft Azure, delivered in waves with rolling cutovers and finishing with a clean data centre exit.",
     url: base,
-    image: `${base}/projects/azure-cloud-migration.png`,
+    image: `${base}/projects/azure-cloud-migration.webp`,
     creator,
     author: { '@type': 'Person', name: 'Tim Lok' },
     keywords: ['Azure', 'Cloud migration', 'Programme management', 'Vendor management', 'Data centre exit', 'Project management'],

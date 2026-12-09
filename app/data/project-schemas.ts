@@ -398,4 +398,23 @@ export const projectSchemas = [
     softwareRequirements: ['Claude Code'],
     maintainer: creator,
   },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'CreativeWork',
+    name: 'Azure cloud migration programme',
+    alternateName: 'azure-cloud-migration',
+    description: "Commercial programme moving an organisation's business applications from on-premises data centres to Microsoft Azure, delivered in waves with rolling cutovers and finishing with a clean data centre exit.",
+    url: base,
+    image: `${base}/projects/azure-cloud-migration.jpg`,
+    creator,
+    author: { '@type': 'Person', name: 'Tim Lok' },
+    keywords: ['Azure', 'Cloud migration', 'Programme management', 'Vendor management', 'Data centre exit', 'Project management'],
+    about: [
+      "Problem: The organisation's business applications ran in on-premises data centres that needed to be exited.",
+      'Approach: Planned the migration in waves with rolling cutovers, and managed the vendor performing the technical moves.',
+      'Solution: Applications moved from on-premises data centres to Microsoft Azure wave by wave.',
+      'Results: Programme completed with a clean data centre exit.',
+    ],
+    maintainer: creator,
+  },
 ]

@@ -20,7 +20,7 @@ export default function CVPage() {
           <h1 className="text-4xl font-display font-light text-foreground mb-3 [text-wrap:balance]">{SITE_NAME}</h1>
           <p className="text-foreground/65 mb-5">Auckland, New Zealand · AI Automation Engineer · Technical PM · Multi-Agent Systems Builder</p>
           <div className="flex flex-wrap gap-5 text-sm font-mono text-muted-foreground">
-            <a href="https://timlok-portfolio.vercel.app" target="_blank" rel="noopener noreferrer" data-umami-event="CV: Portfolio Link" className="hover:text-foreground/70 transition-colors">timlok-portfolio.vercel.app ↗</a>
+            <a href="https://portfolio.timlok.si" target="_blank" rel="noopener noreferrer" data-umami-event="CV: Portfolio Link" className="hover:text-foreground/70 transition-colors">portfolio.timlok.si ↗</a>
             <a href="https://www.linkedin.com/in/timlok" target="_blank" rel="noopener noreferrer" data-umami-event="CV: LinkedIn" className="hover:text-foreground/70 transition-colors">linkedin.com/in/timlok ↗</a>
             <a href="https://github.com/timothylok" target="_blank" rel="noopener noreferrer" data-umami-event="CV: GitHub" className="hover:text-foreground/70 transition-colors">github.com/timothylok ↗</a>
           </div>
@@ -113,7 +113,7 @@ export default function CVPage() {
         </section>
 
         <a
-          href="https://timlok-portfolio.vercel.app/#projects"
+          href="https://portfolio.timlok.si/#projects"
           target="_blank"
           rel="noopener noreferrer"
           data-umami-event="CV: Full Portfolio"

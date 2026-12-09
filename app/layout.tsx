@@ -14,7 +14,7 @@ const bricolageGrotesque = Bricolage_Grotesque({
   weight: ['300', '400', '500', '600', '700'],
 })
 
-const siteUrl = 'https://timlok-portfolio.vercel.app'
+const siteUrl = 'https://portfolio.timlok.si'
 const siteTitle = `${SITE_NAME} – Technical PM & AI Automation Builder`
 const siteDescription = 'Technical PM specialising in AI automation, dashboards, and full-stack delivery. 19 projects shipped with Claude Code. Based in Auckland, NZ.'
 

@@ -13,11 +13,11 @@ export const projects: Project[] = [
   {
     id: 19,
     caseStudySlug: 'portfolio-website',
-    title: 'Tim Lok Portfolio — timlok-portfolio.vercel.app',
+    title: 'Tim Lok Portfolio — portfolio.timlok.si',
     description: 'This site. Built with Next.js 14 App Router and optimised to 1.08s LCP through three targeted decisions. Project filters and stack tags auto-derive from a single data array — adding a project tag registers it everywhere with no manual sync. Contact form via Resend; dual Vercel + Umami analytics tracking every nav click, filter interaction, and link tap.',
     tags: ['Next.js', 'TypeScript', 'Tailwind', 'Framer Motion', 'shadcn/ui', 'Vercel', 'Vercel Analytics', 'Umami', 'Resend', 'Performance'],
     category: 'Full-Stack',
-    url: 'https://timlok-portfolio.vercel.app',
+    url: 'https://portfolio.timlok.si',
   },
   {
     id: 18,

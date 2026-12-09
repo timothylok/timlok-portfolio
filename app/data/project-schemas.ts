@@ -1,4 +1,4 @@
-const base = 'https://timlok-portfolio.vercel.app'
+const base = 'https://portfolio.timlok.si'
 const ogImage = `${base}/og-image.jpg`
 const creator = { '@type': 'Person', name: 'Tim Lok', url: base }
 

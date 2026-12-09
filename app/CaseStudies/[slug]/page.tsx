@@ -3,7 +3,7 @@ import Nav from '@/app/components/nav'
 import Footer from '@/app/components/footer'
 import { caseStudies, getCaseStudy, getRelated } from '@/app/data/case-studies'
 
-const base = 'https://timlok-portfolio.vercel.app'
+const base = 'https://portfolio.timlok.si'
 
 export function generateStaticParams() {
   return caseStudies.map((cs) => ({ slug: cs.slug }))

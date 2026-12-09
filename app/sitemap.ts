@@ -2,7 +2,7 @@ import { MetadataRoute } from 'next'
 import { caseStudies } from './data/case-studies'
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base = 'https://timlok-portfolio.vercel.app'
+  const base = 'https://portfolio.timlok.si'
   const caseStudyUrls: MetadataRoute.Sitemap = caseStudies.map((cs) => ({
     url: `${base}/CaseStudies/${cs.slug}`,
     lastModified: new Date(),

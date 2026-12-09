@@ -5,6 +5,7 @@ import CaseStudiesList from './CaseStudiesList'
 export const metadata = {
   title: 'Case Studies — Tim Lok',
   description: 'In-depth case studies on AI automation, dashboards, and full-stack product delivery by Tim Lok — Technical PM and AI builder based in Auckland, NZ.',
+  alternates: { canonical: '/CaseStudies' },
 }
 
 export default function CaseStudiesIndex() {

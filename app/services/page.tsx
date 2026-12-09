@@ -6,6 +6,7 @@ import { cn } from '@/lib/utils'
 export const metadata = {
   title: `Services — ${SITE_NAME}`,
   description: 'AI systems & automation, full-stack product development, technical project management, and agile delivery — available for contracts and consulting engagements.',
+  alternates: { canonical: '/services' },
 }
 
 const services = [

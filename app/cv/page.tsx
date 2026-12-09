@@ -6,6 +6,7 @@ import { SITE_NAME } from '@/app/data/site'
 export const metadata = {
   title: `CV — ${SITE_NAME}`,
   description: `CV of ${SITE_NAME} — AI Automation Engineer, Technical PM, and Multi-Agent Systems Builder based in Auckland, NZ.`,
+  alternates: { canonical: '/cv' },
 }
 
 export default function CVPage() {

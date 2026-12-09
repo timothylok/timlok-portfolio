@@ -7,6 +7,7 @@ import { projects } from '@/app/data/projects'
 export const metadata = {
   title: `Contact — ${SITE_NAME}`,
   description: `Get in touch with ${SITE_NAME} — Technical PM, AI automation builder, and full-stack developer based in Auckland, NZ.`,
+  alternates: { canonical: '/contact' },
 }
 
 export default function ContactPage() {

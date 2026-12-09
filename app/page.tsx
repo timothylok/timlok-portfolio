@@ -7,6 +7,10 @@ import CTA from './components/cta'
 import Footer from './components/footer'
 import { projectSchemas } from './data/project-schemas'
 
+export const metadata = {
+  alternates: { canonical: '/' },
+}
+
 export default function Home() {
   return (
     <main className="min-h-screen bg-background text-foreground">

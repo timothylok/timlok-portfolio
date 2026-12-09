@@ -15,6 +15,7 @@ export function generateMetadata({ params }: { params: { slug: string } }) {
   return {
     title: `${cs.title} — Case Study | Tim Lok`,
     description: cs.summary,
+    alternates: { canonical: `/CaseStudies/${params.slug}` },
   }
 }
 

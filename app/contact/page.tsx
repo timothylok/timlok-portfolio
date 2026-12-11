@@ -2,7 +2,6 @@ import Nav from '../components/nav'
 import Footer from '../components/footer'
 import ContactForm from '../components/contact-form'
 import { SITE_NAME } from '@/app/data/site'
-import { projects } from '@/app/data/projects'
 
 export const metadata = {
   title: `Contact — ${SITE_NAME}`,
@@ -34,10 +33,6 @@ export default function ContactPage() {
       </section>
 
       <section className="max-w-xl mx-auto px-6 pb-20 text-center">
-        <p className="text-sm text-muted-foreground mb-3">
-          {projects.length} projects shipped in the last 18 months.<br />
-          AI apps, dashboards, automations, and internal tools.
-        </p>
         <p className="text-xs font-mono text-muted-foreground/70">
           Prefer LinkedIn?{' '}
           <a href="https://www.linkedin.com/in/timlok" target="_blank" rel="noopener noreferrer" data-umami-event="Contact: LinkedIn" className="hover:text-foreground/80 transition-colors">

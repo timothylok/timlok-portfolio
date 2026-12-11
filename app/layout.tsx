@@ -16,7 +16,7 @@ const bricolageGrotesque = Bricolage_Grotesque({
 
 const siteUrl = 'https://portfolio.timlok.si'
 const siteTitle = `${SITE_NAME} – Technical PM & AI Automation Builder`
-const siteDescription = 'Technical PM specialising in AI automation, dashboards, and full-stack delivery. 19 projects shipped with Claude Code. Based in Auckland, NZ.'
+const siteDescription = 'Technical PM specialising in AI automation, dashboards, and full-stack delivery. Based in Auckland, NZ.'
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
